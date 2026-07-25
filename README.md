@@ -34,19 +34,21 @@ All examples are implemented using Python with libraries such as:
 # 📂 Repository Structure
 statistics-for-machine-learning/
 
+statistics-for-machine-learning/
 │
-├── notebooks/
-│
-├── 01_one_sample_t_test.ipynb
-├── 02_one_sample_proportion_z_test.ipynb
-├── 03_independent_two_sample_t_test.ipynb
-├── 04_two_proportion_z_test_ab_testing.ipynb
-├── 05_one_way_anova_test.ipynb
-├── 06_chi_square_test_of_independence.ipynb
-├── 07_chi_square_goodness_of_fit_test.ipynb
-│
+├── README.md
 ├── requirements.txt
-└── README.md
+├── .gitignore
+│
+└── notebooks/
+    │
+    ├── 01_one_sample_t_test.ipynb
+    ├── 02_one_sample_proportion_z_test.ipynb
+    ├── 03_independent_two_sample_t_test.ipynb
+    ├── 04_two_proportion_z_test_ab_testing.ipynb
+    ├── 05_one_way_anova_test.ipynb
+    ├── 06_chi_square_test_of_independence.ipynb
+    └── 07_chi_square_goodness_of_fit_test.ipynb
 
 
 ---
