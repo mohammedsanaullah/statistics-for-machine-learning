@@ -34,6 +34,7 @@ All examples are implemented using Python with libraries such as:
 # 📂 Repository Structure
 statistics-for-machine-learning/
 
+```text
 statistics-for-machine-learning/
 │
 ├── README.md
