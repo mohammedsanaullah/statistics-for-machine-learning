@@ -1,0 +1,63 @@
+# =========================
+# Python Virtual Environment
+# =========================
+
+.venv/
+venv/
+env/
+
+
+# =========================
+# Python Cache Files
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# =========================
+# Jupyter Notebook Files
+# =========================
+
+.ipynb_checkpoints/
+
+
+# =========================
+# VS Code Settings
+# =========================
+
+.vscode/
+
+
+# =========================
+# Operating System Files
+# =========================
+
+.DS_Store
+
+
+# =========================
+# Temporary Files
+# =========================
+
+*.log
+*.tmp
+
+
+# =========================
+# Machine Learning Outputs
+# =========================
+
+models/
+*.pkl
+*.joblib
+
+
+# =========================
+# Large Data Files
+# =========================
+
+data/raw/
+*.csv
+*.zip
