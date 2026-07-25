@@ -51,6 +51,7 @@ statistics-for-machine-learning/
     ├── 06_chi_square_test_of_independence.ipynb
     └── 07_chi_square_goodness_of_fit_test.ipynb
 
+```
 
 ---
 
