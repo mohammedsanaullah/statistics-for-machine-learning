@@ -1,4 +1,4 @@
-# 📊 Statistics for Machine Learning with Python
+# Statistics for Machine Learning with Python
 
 **Author:** Mohammed Sanaullah  
 
@@ -31,7 +31,7 @@ All examples are implemented using Python with libraries such as:
 
 ---
 
-# 📂 Repository Structure
+# Repository Structure
 statistics-for-machine-learning/
 
 ```text
@@ -55,7 +55,7 @@ statistics-for-machine-learning/
 
 ---
 
-# 🚀 Future Additions
+# Future Additions
 
 Planned extensions:
 
